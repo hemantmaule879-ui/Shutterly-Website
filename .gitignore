@@ -1,0 +1,15 @@
+# IDE settings
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large backup and deployment files
+SHUTTERLY DEPLO READY/
+Shutterly v8.1.0 Release/
+*.rar
+*.zip
+*.aab
+*.apk

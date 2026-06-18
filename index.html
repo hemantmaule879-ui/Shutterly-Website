@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shutterly | Local Vendor & Creative Freelancer Booking Platform</title>
+  <meta name="description" content="Discover and book verified local event planners, home technicians, developers, makeup artists, photographers, and professional service providers on Shutterly. Browse portfolios, chat directly, and hire commission-free.">
+  <meta name="keywords" content="local vendors, event planner, booking platform, wedding planner, makeup artist, photographer, DJ, mehendi artist, creative marketplace, hire freelancers, Shutterly, Razorpay payments">
+  <meta name="author" content="Shutterly App">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shutterly | Local Vendor & Creative Freelancer Booking Platform">
+  <meta property="og:description" content="Directly connect with local event vendors, makeup artists, photographers, planners, and creative freelancers. Secure payments, zero commission.">
+  <meta property="og:image" content="assets/feature-image.png">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Shutterly | Local Vendor & Creative Freelancer Booking Platform">
+  <meta property="twitter:description" content="Directly connect with local event vendors, makeup artists, photographers, planners, and creative freelancers. Secure payments, zero commission.">
+  <meta property="twitter:image" content="assets/feature-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/icon-1x1.jpg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SVG Gradients Definition -->
+  <svg style="width:0; height:0; position:absolute;" aria-hidden="true">
+    <defs>
+      <linearGradient id="pink-blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#F12B7C" />
+        <stop offset="50%" stop-color="#8B5CF6" />
+        <stop offset="100%" stop-color="#2563EB" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ── Header / Navigation ── -->
+  <header class="header" id="navbar">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <img src="assets/logo.png" alt="Shutterly Logo" style="height: 36px; width: auto; object-fit: contain;">
+        <span>Shutterly</span>
+      </a>
+      
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">☰</button>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#categories" class="nav-link">Categories</a></li>
+        <li><a href="#simulator" class="nav-link">Inside the App</a></li>
+        <li><a href="#pricing" class="nav-link">For Vendors</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download App</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Background Glow Orbs -->
+  <div class="glow-orb glow-orb-1"></div>
+  <div class="glow-orb glow-orb-2"></div>
+  <div class="grid-bg"></div>
+
+  <!-- ── Hero Section ── -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span>✨ Local Vendor Booking Platform</span>
+        </div>
+        <h1 class="hero-title">Book Local <span class="gradient-text">Vendors & Service Providers</span> Instantly</h1>
+        <p class="hero-desc">Connecting you directly with elite local event planners, home technicians, website developers, makeup artists, photographers, and professional service providers across 14+ categories. No middlemen, zero commissions, and secure direct bookings.</p>
+        
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="btn btn-primary">Download Mobile App</a>
+          <a href="#pricing" class="btn btn-secondary">Join as a Vendor</a>
+        </div>
+        
+        <div class="hero-trust">
+          <div class="trust-avatars">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" alt="User avatar">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&h=100&fit=crop&crop=face" alt="User avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="User avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="User avatar">
+          </div>
+          <div class="trust-text">
+            <span>850+ Verified Vendors</span>
+            Active in Maharashtra: Pune, Mumbai, Nashik & more.
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="visual-backdrop-glow"></div>
+        <!-- Phone Mockup 1 (Floating Hero Display) -->
+        <div class="phone-mockup" style="animation: float 6s ease-in-out infinite;">
+          <div class="phone-notch"><div class="phone-speaker"></div></div>
+          <div class="phone-screen">
+            <!-- Simulated Home Feed -->
+            <div class="sim-screen active" style="opacity: 1; pointer-events: auto;">
+              <div class="app-header">
+                <div class="app-logo"><span class="app-logo-pink">S</span>hutterly</div>
+                <div class="app-avatar" style="background-image: url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=60&h=60&fit=crop'); background-size:cover;"></div>
+              </div>
+              <div class="app-search">🔍 Search vendors, category, city...</div>
+              <div class="sim-category-list">
+                <div class="sim-cat-chip active">📸 Photography</div>
+                <div class="sim-cat-chip">💄 Beauty</div>
+                <div class="sim-cat-chip">🎵 Events</div>
+              </div>
+              
+              <!-- Creator Card 1 -->
+              <div class="sim-creator-card">
+                <div class="sim-card-banner" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=300&h=150&fit=crop');"></div>
+                <div class="sim-card-content">
+                  <div class="sim-card-meta">
+                    <div class="sim-card-avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face');"></div>
+                    <div>
+                      <div class="sim-card-name">Arjun Sharma</div>
+                      <div class="sim-card-title">Wedding Photographer</div>
+                    </div>
+                  </div>
+                  <p class="sim-card-desc">Capturing modern love stories across Pune and Mumbai. 8+ years exp.</p>
+                  <div class="sim-card-footer">
+                    <span class="sim-card-price">₹12,500 <span style="font-weight:400; color:var(--text-muted);">onwards</span></span>
+                    <span class="sim-card-rating">★ 4.9 (142 reviews)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Creator Card 2 -->
+              <div class="sim-creator-card" style="margin-bottom:0;">
+                <div class="sim-card-banner" style="background-image: url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=300&h=150&fit=crop');"></div>
+                <div class="sim-card-content">
+                  <div class="sim-card-meta">
+                    <div class="sim-card-avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face');"></div>
+                    <div>
+                      <div class="sim-card-name">Sneha Kapoor</div>
+                      <div class="sim-card-title">Bridal Makeup Artist</div>
+                    </div>
+                  </div>
+                  <p class="sim-card-desc">Professional HD & Airbrush bridal makeup. Available for travel.</p>
+                  <div class="sim-card-footer">
+                    <span class="sim-card-price">₹8,000 <span style="font-weight:400; color:var(--text-muted);">onwards</span></span>
+                    <span class="sim-card-rating">★ 4.8 (93 reviews)</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── App Features Section ── -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">How it benefits you</span>
+        <h2 class="section-title">A Seamless Booking Platform for Clients and Vendors</h2>
+      </div>
+
+      <div class="features-split">
+        <!-- For Clients -->
+        <div class="features-column">
+          <div class="feature-header-box">
+            <div class="feature-header-icon">🔍</div>
+            <h3 class="feature-header-title">For Clients</h3>
+          </div>
+          <div class="feature-item-list">
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Smart Local Discovery</h4>
+                <p class="feature-item-desc">Browse local event vendors, stylists, photographers, and caterers filtered precisely by your city and geographical location.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Interactive Portfolios</h4>
+                <p class="feature-item-desc">Examine verified, high-definition portfolios uploaded directly by vendors before initiating contact.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Direct Chat & Enquiries</h4>
+                <p class="feature-item-desc">Chat directly inside the app. Discuss events, negotiate terms, and finalize details without middleman delays.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Zero Commissions</h4>
+                <p class="feature-item-desc">Pay vendors directly via UPI, cash, or credit. Shutterly charges zero commission on bookings.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- For Vendors -->
+        <div class="features-column accent-border">
+          <div class="feature-header-box">
+            <div class="feature-header-icon" style="color: var(--accent-primary);">🚀</div>
+            <h3 class="feature-header-title">For Service Providers</h3>
+          </div>
+          <div class="feature-item-list">
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Stunning Cloud Portfolio</h4>
+                <p class="feature-item-desc">Upload up to dozens of high-quality photos. Showcase your specialties, bio, pricing, and years of experience.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Direct Client Enquiries</h4>
+                <p class="feature-item-desc">Receive instant chat alerts and enquiry alerts when local clients search for your services.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Commission-Free Revenue</h4>
+                <p class="feature-item-desc">Keep 100% of whatever clients pay you. We don't take a single rupee cut from your bookings.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon-bullet">✓</span>
+              <div>
+                <h4 class="feature-item-title">Sleek Business Dashboard</h4>
+                <p class="feature-item-desc">Manage your profile, view analytics, reply to chats, and launch your listing live in your city instantly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Interactive Categories Browser ── -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">What you can find</span>
+        <h2 class="section-title">Explore Service Specialties</h2>
+      </div>
+
+      <div class="categories-container">
+        <div class="category-tabs" id="category-tabs">
+          <button class="category-tab-btn active" data-target="photography">
+            <span class="category-tab-icon">📷</span>
+            <span>Photography & Video</span>
+          </button>
+          <button class="category-tab-btn" data-target="beauty">
+            <span class="category-tab-icon">💄</span>
+            <span>Beauty & Makeup</span>
+          </button>
+          <button class="category-tab-btn" data-target="event">
+            <span class="category-tab-icon">🎵</span>
+            <span>Events & Entertainment</span>
+          </button>
+          <button class="category-tab-btn" data-target="home">
+            <span class="category-tab-icon">🏠</span>
+            <span>Home Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="auto">
+            <span class="category-tab-icon">🚚</span>
+            <span>Automobile Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="food">
+            <span class="category-tab-icon">☕</span>
+            <span>Food & Catering</span>
+          </button>
+          <button class="category-tab-btn" data-target="construction">
+            <span class="category-tab-icon">🔨</span>
+            <span>Construction & Interior</span>
+          </button>
+          <button class="category-tab-btn" data-target="it">
+            <span class="category-tab-icon">💻</span>
+            <span>Digital & IT Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="business">
+            <span class="category-tab-icon">💼</span>
+            <span>Business Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="education">
+            <span class="category-tab-icon">📚</span>
+            <span>Education & Training</span>
+          </button>
+          <button class="category-tab-btn" data-target="health">
+            <span class="category-tab-icon">❤️</span>
+            <span>Health & Wellness</span>
+          </button>
+          <button class="category-tab-btn" data-target="pet">
+            <span class="category-tab-icon">🐾</span>
+            <span>Pet Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="fashion">
+            <span class="category-tab-icon">👗</span>
+            <span>Fashion Services</span>
+          </button>
+          <button class="category-tab-btn" data-target="creative">
+            <span class="category-tab-icon">🎨</span>
+            <span>Creative Services</span>
+          </button>
+        </div>
+
+        <div class="category-content-panel" id="category-panel-container">
+          <!-- Photography Panel -->
+          <div class="category-panel active" id="panel-photography">
+            <h3 class="category-panel-title">Photography & Video</h3>
+            <p style="margin-bottom:var(--sp-lg);">Hire expert shutterbugs to capture weddings, family milestones, products, or marketing campaigns.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Wedding Photographer</span>
+              <span class="sub-chip">Pre-Wedding Photographer</span>
+              <span class="sub-chip">Event Photographer</span>
+              <span class="sub-chip">Product Photographer</span>
+              <span class="sub-chip">Drone Photographer</span>
+              <span class="sub-chip">Cinematographer</span>
+              <span class="sub-chip">Video Editor</span>
+              <span class="sub-chip">Reel Editor</span>
+              <span class="sub-chip">Podcast Editor</span>
+            </div>
+          </div>
+
+          <!-- Beauty Panel -->
+          <div class="category-panel" id="panel-beauty">
+            <h3 class="category-panel-title">Beauty & Makeup</h3>
+            <p style="margin-bottom:var(--sp-lg);">Look your absolute best with elite local stylists and makeup artists for any occasion.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Bridal Makeup Artist</span>
+              <span class="sub-chip">Party Makeup Artist</span>
+              <span class="sub-chip">Hairstylist</span>
+              <span class="sub-chip">Nail Artist</span>
+              <span class="sub-chip">Mehendi Artist</span>
+              <span class="sub-chip">Tattoo Artist</span>
+            </div>
+          </div>
+
+          <!-- Event Panel -->
+          <div class="category-panel" id="panel-event">
+            <h3 class="category-panel-title">Events & Entertainment</h3>
+            <p style="margin-bottom:var(--sp-lg);">Enlist performers, sound setups, and planners to orchestrate an unforgettable event or concert.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">DJ</span>
+              <span class="sub-chip">Singer</span>
+              <span class="sub-chip">Rapper</span>
+              <span class="sub-chip">Dancer</span>
+              <span class="sub-chip">Choreographer</span>
+              <span class="sub-chip">Event Planner</span>
+              <span class="sub-chip">Wedding Planner</span>
+              <span class="sub-chip">Sound System Provider</span>
+            </div>
+          </div>
+
+          <!-- Home Panel -->
+          <div class="category-panel" id="panel-home">
+            <h3 class="category-panel-title">Home Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Find reliable, skilled local handymen and technicians to fix, paint, install, or optimize your home space.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Electrician</span>
+              <span class="sub-chip">Plumber</span>
+              <span class="sub-chip">Carpenter</span>
+              <span class="sub-chip">Painter</span>
+              <span class="sub-chip">AC Technician</span>
+              <span class="sub-chip">CCTV Installer</span>
+              <span class="sub-chip">Pest Control</span>
+            </div>
+          </div>
+
+          <!-- Automobile Panel -->
+          <div class="category-panel" id="panel-auto">
+            <h3 class="category-panel-title">Automobile Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Expert mechanics and detailing professionals to keep your car and bike in top-notch condition.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Car Repair</span>
+              <span class="sub-chip">Bike Repair</span>
+              <span class="sub-chip">Car Detailing</span>
+              <span class="sub-chip">Car Rental</span>
+              <span class="sub-chip">Driver On Demand</span>
+            </div>
+          </div>
+
+          <!-- Food & Catering Panel -->
+          <div class="category-panel" id="panel-food">
+            <h3 class="category-panel-title">Food & Catering</h3>
+            <p style="margin-bottom:var(--sp-lg);">Delight your guests with professional catering, home chefs, and custom cake designs.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Caterer</span>
+              <span class="sub-chip">Baker</span>
+              <span class="sub-chip">Home Chef</span>
+              <span class="sub-chip">Tiffin Service</span>
+              <span class="sub-chip">Cake Designer</span>
+            </div>
+          </div>
+
+          <!-- Construction Panel -->
+          <div class="category-panel" id="panel-construction">
+            <h3 class="category-panel-title">Construction & Interior</h3>
+            <p style="margin-bottom:var(--sp-lg);">Build, design, and renovate your dream spaces with certified interior design and building contractors.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Architect</span>
+              <span class="sub-chip">Interior Designer</span>
+              <span class="sub-chip">Civil Contractor</span>
+              <span class="sub-chip">Furniture Designer</span>
+              <span class="sub-chip">Modular Kitchen Expert</span>
+            </div>
+          </div>
+
+          <!-- IT & Digital Panel -->
+          <div class="category-panel" id="panel-it">
+            <h3 class="category-panel-title">Digital & IT Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Hire top-tier digital talent to develop websites, build apps, design branding, or grow your business online.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Website Developer</span>
+              <span class="sub-chip">App Developer</span>
+              <span class="sub-chip">UI/UX Designer</span>
+              <span class="sub-chip">Graphic Designer</span>
+              <span class="sub-chip">Logo Designer</span>
+              <span class="sub-chip">SEO Expert</span>
+              <span class="sub-chip">Digital Marketer</span>
+              <span class="sub-chip">Content Writer</span>
+            </div>
+          </div>
+
+          <!-- Business Services Panel -->
+          <div class="category-panel" id="panel-business">
+            <h3 class="category-panel-title">Business Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Professional tax planning, bookkeeping, and business development consultancy for your enterprises.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Accountant</span>
+              <span class="sub-chip">GST Consultant</span>
+              <span class="sub-chip">Tax Consultant</span>
+              <span class="sub-chip">Business Consultant</span>
+              <span class="sub-chip">Virtual Assistant</span>
+            </div>
+          </div>
+
+          <!-- Education & Training Panel -->
+          <div class="category-panel" id="panel-education">
+            <h3 class="category-panel-title">Education & Training</h3>
+            <p style="margin-bottom:var(--sp-lg);">Personalized home tutoring, coding lessons, music, dance and physical fitness trainers.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Home Tutor</span>
+              <span class="sub-chip">Online Tutor</span>
+              <span class="sub-chip">Coding Teacher</span>
+              <span class="sub-chip">Music Teacher</span>
+              <span class="sub-chip">Dance Teacher</span>
+              <span class="sub-chip">Fitness Coach</span>
+            </div>
+          </div>
+
+          <!-- Health & Wellness Panel -->
+          <div class="category-panel" id="panel-health">
+            <h3 class="category-panel-title">Health & Wellness</h3>
+            <p style="margin-bottom:var(--sp-lg);">Achieve your fitness and healing goals with nutritionists, yoga trainers, and physiotherapists.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Personal Trainer</span>
+              <span class="sub-chip">Yoga Trainer</span>
+              <span class="sub-chip">Nutritionist</span>
+              <span class="sub-chip">Physiotherapist</span>
+              <span class="sub-chip">Dietitian</span>
+            </div>
+          </div>
+
+          <!-- Pet Services Panel -->
+          <div class="category-panel" id="panel-pet">
+            <h3 class="category-panel-title">Pet Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Keep your furry family members happy with specialized walkers, trainers, boarding, and grooming.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Pet Groomer</span>
+              <span class="sub-chip">Dog Trainer</span>
+              <span class="sub-chip">Pet Walker</span>
+              <span class="sub-chip">Pet Boarding</span>
+            </div>
+          </div>
+
+          <!-- Fashion Services Panel -->
+          <div class="category-panel" id="panel-fashion">
+            <h3 class="category-panel-title">Fashion Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Bespoke tailoring, custom boutique design, styling, and wardrobe consultation in your city.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Tailor</span>
+              <span class="sub-chip">Boutique Owner</span>
+              <span class="sub-chip">Fashion Designer</span>
+              <span class="sub-chip">Personal Stylist</span>
+            </div>
+          </div>
+
+          <!-- Creative Services Panel -->
+          <div class="category-panel" id="panel-creative">
+            <h3 class="category-panel-title">Creative Services</h3>
+            <p style="margin-bottom:var(--sp-lg);">Enlist illustrators, animators, scriptwriters, voiceover artists, and music producers for your project.</p>
+            <div class="subcategory-chips">
+              <span class="sub-chip">Animator</span>
+              <span class="sub-chip">Illustrator</span>
+              <span class="sub-chip">Voice Over Artist</span>
+              <span class="sub-chip">Music Producer</span>
+              <span class="sub-chip">Script Writer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Interactive App Simulator Walkthrough Section ── -->
+  <section class="section" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Take a tour</span>
+        <h2 class="section-title">How the App Works</h2>
+      </div>
+
+      <div class="simulator-layout">
+        <!-- Selector Controls -->
+        <div class="sim-controls">
+          <div class="sim-control-card active" data-screen="home">
+            <div class="sim-control-header">
+              <div class="sim-control-num">1</div>
+              <h3 class="sim-control-title">Discover Vendors</h3>
+            </div>
+            <p class="sim-control-desc">Search and filter through local event vendors, stylists, and freelancers across Pune, Mumbai, Nashik, and beyond.</p>
+          </div>
+
+          <div class="sim-control-card" data-screen="profile">
+            <div class="sim-control-header">
+              <div class="sim-control-num">2</div>
+              <h3 class="sim-control-title">Review Portfolios</h3>
+            </div>
+            <p class="sim-control-desc">Deep dive into vendor portfolios. Check experience years, pricing transparency, specialties, and real client reviews.</p>
+          </div>
+
+          <div class="sim-control-card" data-screen="chat">
+            <div class="sim-control-header">
+              <div class="sim-control-num">3</div>
+              <h3 class="sim-control-title">Chat Directly</h3>
+            </div>
+            <p class="sim-control-desc">Discuss dates, request customized quotation packages, and coordinate logistics directly in our real-time chat room.</p>
+          </div>
+
+          <div class="sim-control-card" data-screen="payment">
+            <div class="sim-control-header">
+              <div class="sim-control-num">4</div>
+              <h3 class="sim-control-title">Secure Razorpay Escrow</h3>
+            </div>
+            <p class="sim-control-desc">Finalize bookings with secure digital payment structures powered securely by Razorpay. Zero commission deduction.</p>
+          </div>
+        </div>
+
+        <!-- Phone display screen (changes according to active control) -->
+        <div class="sim-visual-column" style="display:flex; justify-content:center;">
+          <div class="phone-mockup">
+            <div class="phone-notch"><div class="phone-speaker"></div></div>
+            <div class="phone-screen">
+              
+              <!-- Home Screen -->
+              <div class="sim-screen active" id="screen-home">
+                <div class="app-header">
+                  <div class="app-logo"><span class="app-logo-pink">S</span>hutterly</div>
+                  <div class="app-avatar" style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&h=60&fit=crop'); background-size:cover;"></div>
+                </div>
+                <div class="app-search">🔍 Event Vendors, Nashik</div>
+                <div class="sim-category-list">
+                  <div class="sim-cat-chip active">📷 Photography</div>
+                  <div class="sim-cat-chip">💄 Beauty</div>
+                </div>
+                <div class="sim-creator-card" style="margin-bottom:0;">
+                  <div class="sim-card-banner" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=300&h=150&fit=crop');"></div>
+                  <div class="sim-card-content">
+                    <div class="sim-card-meta">
+                      <div class="sim-card-avatar" style="background-image: url('https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face');"></div>
+                      <div>
+                        <div class="sim-card-name">Rahul Verma</div>
+                        <div class="sim-card-title">Cinematographer</div>
+                      </div>
+                    </div>
+                    <p class="sim-card-desc">Elite cinematography & drone coverage. Capturing magical films.</p>
+                    <div class="sim-card-footer">
+                      <span class="sim-card-price">₹18,000 <span style="font-weight:400; color:var(--text-muted);">onwards</span></span>
+                      <span class="sim-card-rating">★ 4.9 (78 reviews)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Profile Screen -->
+              <div class="sim-screen" id="screen-profile">
+                <div class="sim-profile-header">
+                  <div class="sim-profile-avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face');"></div>
+                  <div class="sim-profile-name">Arjun Sharma</div>
+                  <div class="sim-profile-title">Wedding Photographer</div>
+                  <div class="sim-profile-location">📍 Pune, Maharashtra</div>
+                  <div class="sim-profile-stats">
+                    <div class="sim-stat-box"><div class="sim-stat-num">8+</div><div class="sim-stat-lbl">Years Exp</div></div>
+                    <div class="sim-stat-box"><div class="sim-stat-num">142</div><div class="sim-stat-lbl">Bookings</div></div>
+                    <div class="sim-stat-box"><div class="sim-stat-num">4.9</div><div class="sim-stat-lbl">Rating</div></div>
+                  </div>
+                  <div class="sim-profile-gallery">
+                    <div class="sim-gallery-img" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=150&h=150&fit=crop');"></div>
+                    <div class="sim-gallery-img" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=150&h=150&fit=crop');"></div>
+                    <div class="sim-gallery-img" style="background-image: url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=150&h=150&fit=crop');"></div>
+                  </div>
+                  <div class="sim-profile-actions">
+                    <div class="sim-btn-chat">💬 Chat Now</div>
+                    <div class="sim-btn-quote">📋 Get Quotation</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Chat Screen -->
+              <div class="sim-screen" id="screen-chat">
+                <div class="sim-chat-bar">
+                  <div class="sim-chat-back">←</div>
+                  <div class="sim-chat-title-box">
+                    <div class="sim-chat-title">Arjun Sharma</div>
+                    <div class="sim-chat-status">🟢 Active Now</div>
+                  </div>
+                </div>
+                <div class="sim-chat-msgs">
+                  <div class="sim-msg received">Hello, thanks for reaching out! I am available on October 12th for a pre-wedding shoot.</div>
+                  <div class="sim-msg sent">Awesome! Do you travel to Lonavala for shoots? Also, what are the travel charges?</div>
+                  <div class="sim-msg received">Yes, I cover Lonavala frequently! Travel charges are ₹2,500. I can send a quotation request.</div>
+                </div>
+                <div class="sim-chat-input-area">
+                  <div class="sim-chat-input">Type message...</div>
+                  <button class="sim-chat-send">➔</button>
+                </div>
+              </div>
+
+              <!-- Payment Screen -->
+              <div class="sim-screen" id="screen-payment">
+                <div class="sim-pay-status">
+                  <div class="sim-pay-icon">✓</div>
+                  <div class="sim-pay-title">Booking Secured</div>
+                  <div class="sim-pay-subtitle">Transaction ID: TXN8491823</div>
+                  
+                  <div class="sim-receipt-box">
+                    <div class="sim-receipt-row"><span>Vendor:</span><span>Arjun Sharma</span></div>
+                    <div class="sim-receipt-row"><span>Event Date:</span><span>12 Oct 2026</span></div>
+                    <div class="sim-receipt-row"><span>Type:</span><span>Pre-Wedding Shoot</span></div>
+                    <div class="sim-receipt-row"><span>Deposit paid:</span><span>₹2,500</span></div>
+                    <div class="sim-receipt-row total"><span>Total Paid:</span><span>₹2,500</span></div>
+                  </div>
+                  
+                  <p style="font-size:0.6rem; color:var(--text-muted); margin-top:16px;">Payments processed securely via Razorpay Escrow.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── For Service Providers: Pricing Section ── -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Grow your business</span>
+        <h2 class="section-title">Zero Commissions. Maximum Bookings.</h2>
+        <p>Whether you're starting out or already established, Shutterly helps you get discovered by high-paying local clients.</p>
+      </div>
+
+      <div class="pricing-layout">
+        <!-- Yearly Live Subscription Plan -->
+        <div class="pricing-card premium" style="flex: 1;">
+          <span class="pricing-popular-tag">Best Value</span>
+          <div class="pricing-header">
+            <h3 class="pricing-plan-name">Vendor Live Subscription</h3>
+            <div class="pricing-price">₹1,199<span> / Year</span></div>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:8px;">Activate your listing, get direct leads, and earn commission-free all year round.</p>
+          </div>
+          
+          <ul class="pricing-features">
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> <strong>365 Days of Search Visibility</strong> in your city</li>
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> <strong>Zero Commission Fees</strong> (keep 100% of your earnings)</li>
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> Unlimited client chats & direct enquiries</li>
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> Upload unlimited portfolio images</li>
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> Interactive price tags & custom packages</li>
+            <li class="pricing-feature-item"><span class="pricing-feature-icon">✓</span> Razorpay direct bank settlements setup</li>
+          </ul>
+
+          <a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="btn btn-primary" style="text-align: center;">Go Live Instantly</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ Section ── -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Got questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What categories of creative professionals can sign up?</span>
+            <span class="faq-toggle-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Shutterly is home to a wide range of local creative professionals. This includes photographers (wedding, pre-wedding, event, product, drone), makeup artists, hairstylists, nail artists, mehendi artists, DJs, live musicians, stage choreographers, event and wedding planners, website/app developers, graphic designers, SEO experts, interior designers, and more.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Does Shutterly charge commission on bookings?</span>
+            <span class="faq-toggle-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>No, Shutterly charges <strong>zero commission</strong>. All agreements, package negotiations, and payment structures are made directly between the client and the vendor. The vendor retains 100% of the booking value. Clients can pay vendors via UPI, bank transfer, cash, or credit cards.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the yearly vendor subscription work?</span>
+            <span class="faq-toggle-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Setting up your portfolio profile and accessing the vendor dashboard is completely free. However, to display your profile in active search results so local clients can search and chat with you, you subscribe to an annual plan for ₹1,199. You can subscribe securely using UPI or cards via our Razorpay integration directly inside the app. If your subscription expires, your profile remains saved, but you won't appear live to clients until you renew.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do clients find vendors?</span>
+            <span class="faq-toggle-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Clients search for specific creative services (e.g. "Bridal Makeup Artist") and select their location. Shutterly uses geographical coordinate coordinates to match clients with vendors near them first, displaying detailed profiles, ratings, prices, and portfolios to make choosing easy.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is my personal data safe with Shutterly?</span>
+            <span class="faq-toggle-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, your data is completely secure. We use industry-standard Firebase security for credentials and authentication, and all financial transactions are processed securely through Razorpay. We do not store credit card or UPI details on our backend servers. For details, view our <a href="privacy.html" style="color:var(--accent-primary); text-decoration:underline;">Privacy Policy</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Bottom CTA & App Download Section ── -->
+  <section class="section" id="download" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="cta-banner">
+        <h2 class="cta-title">Ready to Bring Your Vision to Life?</h2>
+        <p class="cta-desc">Download Shutterly on your mobile device today. Discover local talent, view portfolios, chat instantly, and book secure services without commissions.</p>
+        
+        <div class="cta-buttons">
+          <!-- Custom SVG Google Play Button -->
+          <a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="store-btn">
+            <svg class="cta-btn-icon" viewBox="0 0 135 40" style="height: 48px;">
+              <rect x="0.5" y="0.5" width="134" height="39" rx="6" fill="#000000" stroke="#a6a6a6" stroke-width="1"/>
+              <!-- Google Play Icon -->
+              <path d="M12 11.2v17.6c0 .5.3.8.7.9l9.3-9-9.3-9.2a.8.8 0 0 0-.7.7z" fill="#00e676"/>
+              <path d="M22.7 21.6l4.6-4.5-5.3-3.1-4.7 4.7 5.4 2.9z" fill="#ffd600"/>
+              <path d="M12 9.2c.2 0 .5.1.7.2l15.4 8.9-5.4 5.3-10.7-14.4z" fill="#ff1744"/>
+              <path d="M12 30.8c.2 0 .5-.1.7-.2l15.4-8.9-5.4-5.3-10.7 14.4z" fill="#00b0ff"/>
+              <text x="42" y="18" fill="#ffffff" font-family="Outfit, sans-serif" font-size="7" font-weight="bold">GET IT ON</text>
+              <text x="42" y="29" fill="#ffffff" font-family="Outfit, sans-serif" font-size="11" font-weight="bold">Google Play</text>
+            </svg>
+          </a>
+          
+          <!-- Custom SVG App Store Button -->
+          <a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="store-btn">
+            <svg class="cta-btn-icon" viewBox="0 0 135 40" style="height: 48px;">
+              <rect x="0.5" y="0.5" width="134" height="39" rx="6" fill="#000000" stroke="#a6a6a6" stroke-width="1"/>
+              <!-- Apple Icon -->
+              <path d="M20.4 13.8c0-2.4 2-3.6 2-3.6-1.1-1.6-2.9-1.9-3.5-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.2-.9-1.6 0-3.1.9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 2.9 2.4 1.1 0 1.6-.7 3-.7 1.3 0 1.8.7 3 .7 1.2 0 2-.1 2.8-1.2 1-.1 1.6-1.4 2.1-2.4 1-.1 1.6-2.4 1.6-2.4-.1 0-2.1-.8-2.1-3.1zM18.1 7.2c.8-1 1.3-2.4 1.2-3.7-1.1.1-2.5.8-3.3 1.7-.7.8-1.3 2.2-1.1 3.5 1.2.1 2.4-.5 3.2-1.5z" fill="#ffffff"/>
+              <text x="42" y="18" fill="#ffffff" font-family="Outfit, sans-serif" font-size="7" font-weight="bold">Download on the</text>
+              <text x="42" y="29" fill="#ffffff" font-family="Outfit, sans-serif" font-size="11" font-weight="bold">App Store</text>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="assets/logo.png" alt="Shutterly Logo" style="height: 32px; width: auto; object-fit: contain;">
+            <span>Shutterly</span>
+          </a>
+          <p class="footer-desc">Connect directly with local creative specialists. Book commission-free with secure tools.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+
+        <!-- Clients -->
+        <div>
+          <h4 class="footer-title">For Clients</h4>
+          <ul class="footer-links">
+            <li><a href="#features" class="footer-link">How it Works</a></li>
+            <li><a href="#categories" class="footer-link">Browse Categories</a></li>
+            <li><a href="#simulator" class="footer-link">Mobile Simulator</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.shutterly.app&pcampaignid=web_share" target="_blank" rel="noopener" class="footer-link">Download App</a></li>
+          </ul>
+        </div>
+
+        <!-- Vendors -->
+        <div>
+          <h4 class="footer-title">For Vendors</h4>
+          <ul class="footer-links">
+            <li><a href="#pricing" class="footer-link">Go Live Rates</a></li>
+            <li><a href="#pricing" class="footer-link">Subscription Details</a></li>
+            <li><a href="#faq" class="footer-link">Vendor FAQs</a></li>
+            <li><a href="mailto:hemantmaule879@gmail.com" class="footer-link">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact / Info -->
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <p class="footer-desc" style="margin-bottom: var(--sp-sm);">Have a question or request? Reach our support desk:</p>
+          <p class="footer-link" style="font-weight:600; color:var(--text-primary);">📧 hemantmaule879@gmail.com</p>
+          <p class="footer-desc" style="font-size:0.75rem; margin-top:var(--sp-base);">Shutterly © 2026. All rights reserved.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Shutterly is a registered product, matching local creative vendors across cities in India.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
